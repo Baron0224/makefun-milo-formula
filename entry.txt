@@ -1,0 +1,5 @@
+MILO LOCK (paste verbatim every scene): Milo, an orange tabby, amber eyes, cream belly, red collar, brass bell; the Rain Lantern, amber glow, bamboo frame. STYLE LOCK: cel-shaded 2D, rain-slick teal streets, amber rim light, 24fps, 16:9.
+TEMPLATE: [MILO LOCK]+[SCENE]+[ACTION]+[CAMERA: shot, lens, move]+[SOUND: rain bed+one foley+one motif]+[STYLE LOCK].
+WORKFLOW: 1 write the lock; 2 storyboard 6 scenes; 3 keyframe each, seed 42, same reference frame; 4 animate 4s/scene, motion 0.35, same seed; 5 sound: rain -18dB, bell motif, no music over dialogue; 6 QC: first/last frame, drift >5% = regenerate.
+TOOLS: keyframes Midjourney/Stable Diffusion (seed 42, 16:9); video Runway/Kling (img-to-video, camera lock); sound ElevenLabs/Suno (rain loop, bell chime); edit CapCut (cut on bell, grade teal/amber).
+SCENES: 1 rainy street, Milo shelters; 2 lantern shop, glow finds him; 3 first carry, bell rings; 4 storm, lantern shields; 5 bridge, light doubles on stone; 6 dawn, lantern out, Milo home.
