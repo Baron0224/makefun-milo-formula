@@ -40,7 +40,14 @@ def main() -> int:
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
     target = out_dir / "entry.txt"
-    target.write_bytes(text.encode("utf-8"))
+    payload = text.encode("utf-8")
+    target.write_bytes(payload)
+    # Write-verify: read the file back and confirm it is byte-identical
+    # to what was intended, so a partial or truncated write fails loudly
+    # instead of shipping a silently damaged entry.
+    if target.read_bytes() != payload:
+        print(f"verify failed: {target} does not match the entry text", file=sys.stderr)
+        return 1
     print(f"wrote {len(text)} chars to {target}")
     return 0
 
